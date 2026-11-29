@@ -1,8 +1,59 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T17:40:33.713166+00:00",
-  "count": 8,
+  "generated_at": "2026-11-29T23:58:27.898694+00:00",
+  "count": 12,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+      "published_at": "2026-11-29T23:10:47+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Позитивний тон для ETH за ключовими словами.",
+      "triggers": [
+        "upgrade",
+        "breakthrough"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "snippet": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+      "published_at": "2026-11-29T22:37:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "snippet": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+      "published_at": "2026-11-29T22:22:44+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "snippet": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+      "published_at": "2026-11-29T18:27:05+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "breakthrough"
+      ]
+    },
     {
       "source": "Decrypt",
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
