@@ -1,8 +1,23 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T18:14:20.740806+00:00",
-  "count": 11,
+  "generated_at": "2026-11-29T00:25:16.871734+00:00",
+  "count": 12,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "snippet": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+      "published_at": "2026-11-28T19:06:11+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
     {
       "source": "Decrypt",
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -31,7 +46,7 @@
       "source": "CoinDesk",
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
       "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "snippet": "The purchase increased Tether's total holding by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+      "snippet": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
       "published_at": "2026-11-28T16:01:54+00:00",
       "impact": "нейтральний",
       "coins": [
