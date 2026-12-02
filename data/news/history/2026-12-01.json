@@ -1,8 +1,449 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:57:56.534969+00:00",
-  "count": 9,
+  "generated_at": "2026-12-02T07:50:59.218521+00:00",
+  "count": 45,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
+      "published_at": "2026-12-01T23:23:33+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+      "snippet": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+      "published_at": "2026-12-01T22:36:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+      "published_at": "2026-12-01T22:25:41+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "snippet": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+      "published_at": "2026-12-01T22:21:42+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+      "published_at": "2026-12-01T22:13:01+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "snippet": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+      "published_at": "2026-12-01T21:46:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
+      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+      "snippet": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
+      "published_at": "2026-12-01T20:57:25+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+      "snippet": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S.…",
+      "published_at": "2026-12-01T20:36:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges.",
+      "published_at": "2026-12-01T20:23:20+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+      "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "snippet": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+      "published_at": "2026-12-01T20:16:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+      "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+      "snippet": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
+      "published_at": "2026-12-01T19:36:03+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "theft"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
+      "published_at": "2026-12-01T19:26:48+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+      "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "snippet": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying…",
+      "published_at": "2026-12-01T18:06:51+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
+      "published_at": "2026-12-01T17:19:37+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
+      "published_at": "2026-12-01T17:09:16+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "approval"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "snippet": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
+      "published_at": "2026-12-01T17:00:54+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "breakthrough"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+      "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "snippet": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
+      "published_at": "2026-12-01T16:50:53+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "surge",
+        "surges"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Inside The Community Racing to Port GTA 6 to PC",
+      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+      "snippet": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
+      "published_at": "2026-12-01T16:23:36+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+      "snippet": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
+      "published_at": "2026-12-01T16:17:59+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "snippet": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
+      "published_at": "2026-12-01T15:38:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "snippet": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+      "published_at": "2026-12-01T15:06:18+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "XRP"
+      ],
+      "note": "Нейтрально щодо XRP -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+      "snippet": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money.",
+      "published_at": "2026-12-01T14:05:47+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "fraud"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "snippet": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to…",
+      "published_at": "2026-12-01T14:01:03+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "ECB digital euro initiative draws interest from 130 institutions",
+      "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
+      "published_at": "2026-12-01T13:53:35+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
+      "published_at": "2026-12-01T13:30:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+      "snippet": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
+      "published_at": "2026-12-01T13:21:13+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+      "snippet": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
+      "published_at": "2026-12-01T13:14:14+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
+      "published_at": "2026-12-01T13:05:43+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "snippet": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "snippet": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin says the…",
+      "published_at": "2026-12-01T12:55:42+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Нейтрально щодо BTC, ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
+      "link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+      "snippet": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal Reserve.",
+      "published_at": "2026-12-01T12:51:11+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "breakthrough"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
+      "published_at": "2026-12-01T12:47:02+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Негативний тон для BTC, ETH за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+      "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "snippet": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
+      "published_at": "2026-12-01T12:29:12+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+      "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
+      "published_at": "2026-12-01T11:51:15+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+      "snippet": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
+      "published_at": "2026-12-01T11:50:50+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "snippet": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
+      "published_at": "2026-12-01T10:28:51+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "CoinDesk",
       "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
