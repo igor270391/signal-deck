@@ -1,8 +1,387 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:50:59.218521+00:00",
-  "count": 8,
+  "generated_at": "2026-12-03T10:07:28.505717+00:00",
+  "count": 37,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.",
+      "published_at": "2026-12-02T23:19:29+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "exploit"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+      "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+      "snippet": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
+      "published_at": "2026-12-02T22:46:05+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+      "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+      "snippet": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces…",
+      "published_at": "2026-12-02T22:16:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+      "published_at": "2026-12-02T22:04:48+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
+      "published_at": "2026-12-02T21:46:10+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "upgrade",
+        "breakthrough"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
+      "published_at": "2026-12-02T21:33:40+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "fraud"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "snippet": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
+      "published_at": "2026-12-02T21:16:04+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "bearish",
+        "fine"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+      "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+      "snippet": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.",
+      "published_at": "2026-12-02T20:36:04+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+      "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
+      "published_at": "2026-12-02T20:18:37+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+      "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
+      "published_at": "2026-12-02T19:54:42+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "expands"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+      "snippet": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
+      "published_at": "2026-12-02T19:48:01+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+      "snippet": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
+      "published_at": "2026-12-02T19:41:58+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "lawsuit"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+      "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+      "snippet": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than…",
+      "published_at": "2026-12-02T19:18:03+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
+      "published_at": "2026-12-02T19:13:27+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
+      "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+      "snippet": "Committee votes advanced Trump’s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January—or the process resets, leaving crypto’s rulemakers…",
+      "published_at": "2026-12-02T18:36:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange.",
+      "published_at": "2026-12-02T17:41:57+00:00",
+      "impact": "негативний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Негативний тон для ETH за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+      "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+      "snippet": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+      "published_at": "2026-12-02T17:36:03+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack",
+        "stolen"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
+      "published_at": "2026-12-02T17:10:07+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+      "snippet": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+      "published_at": "2026-12-02T17:06:03+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "recovery"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "snippet": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
+      "published_at": "2026-12-02T16:54:36+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack",
+        "stolen"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+      "link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+      "snippet": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.",
+      "published_at": "2026-12-02T16:41:10+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "snippet": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply,…",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "snippet": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
+      "published_at": "2026-12-02T15:52:58+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "snippet": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
+      "published_at": "2026-12-02T15:36:49+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "approval",
+        "expands"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad…",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "impact": "негативний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Негативний тон для ETH за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack",
+        "stolen"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "snippet": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out.",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+      "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "snippet": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
+      "published_at": "2026-12-02T13:33:23+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+      "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+      "snippet": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
+      "published_at": "2026-12-02T11:56:48+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "scam"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+      "snippet": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
+      "published_at": "2026-12-02T10:53:15+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
