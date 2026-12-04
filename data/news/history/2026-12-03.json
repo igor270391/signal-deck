@@ -1,8 +1,490 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T10:07:28.505717+00:00",
-  "count": 14,
+  "generated_at": "2026-12-04T07:10:53.346082+00:00",
+  "count": 51,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+      "published_at": "2026-12-03T22:27:13+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "crash",
+        "plunge",
+        "plunges"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
+      "published_at": "2026-12-03T22:10:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+      "snippet": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
+      "published_at": "2026-12-03T22:06:03+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "fine"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
+      "published_at": "2026-12-03T21:58:24+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "launch"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "snippet": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+      "published_at": "2026-12-03T21:42:27+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "snippet": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat…",
+      "published_at": "2026-12-03T21:16:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+      "published_at": "2026-12-03T21:09:19+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "upgrade",
+        "institutional"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+      "snippet": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.",
+      "published_at": "2026-12-03T20:36:28+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "crash",
+        "crashes",
+        "plunge"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
+      "published_at": "2026-12-03T20:19:09+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "snippet": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+      "published_at": "2026-12-03T19:38:02+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+      "published_at": "2026-12-03T18:49:01+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "snippet": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
+      "published_at": "2026-12-03T18:36:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "snippet": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
+      "published_at": "2026-12-03T18:27:37+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
+      "published_at": "2026-12-03T18:06:57+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "sell-off"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "snippet": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
+      "published_at": "2026-12-03T18:04:54+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
+      "published_at": "2026-12-03T17:21:49+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "snippet": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+      "published_at": "2026-12-03T17:03:38+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "selloff"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "snippet": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
+      "published_at": "2026-12-03T16:58:47+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "crash",
+        "crashes",
+        "collapse"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
+      "published_at": "2026-12-03T16:54:43+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "This Week, Crypto Remembered What Its Name Means",
+      "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+      "snippet": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
+      "published_at": "2026-12-03T16:31:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "snippet": "",
+      "published_at": "2026-12-03T16:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "snippet": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims.",
+      "published_at": "2026-12-03T15:26:36+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "breakthrough"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "snippet": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
+      "published_at": "2026-12-03T14:32:11+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "plunge"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+      "published_at": "2026-12-03T14:19:39+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+      "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "snippet": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated…",
+      "published_at": "2026-12-03T14:01:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "snippet": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+      "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+      "snippet": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
+      "published_at": "2026-12-03T13:52:44+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "exploit"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
+      "published_at": "2026-12-03T13:46:01+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "SOL"
+      ],
+      "note": "Позитивний тон для SOL за ключовими словами.",
+      "triggers": [
+        "recovery"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "snippet": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
+      "published_at": "2026-12-03T13:45:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "snippet": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
+      "published_at": "2026-12-03T13:19:41+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "snippet": "Your day-ahead look for Dec. 3, 2026",
+      "published_at": "2026-12-03T12:38:49+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "snippet": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They…",
+      "published_at": "2026-12-03T12:10:56+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+      "published_at": "2026-12-03T12:02:13+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "snippet": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+      "published_at": "2026-12-03T11:48:26+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "snippet": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
+      "published_at": "2026-12-03T11:28:20+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+      "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+      "snippet": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.",
+      "published_at": "2026-12-03T11:11:40+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "rallies"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "snippet": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+      "published_at": "2026-12-03T10:12:22+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "crash",
+        "plunge",
+        "plunges"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
