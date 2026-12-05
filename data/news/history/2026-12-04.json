@@ -1,8 +1,38 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T23:48:37.809485+00:00",
-  "count": 49,
+  "generated_at": "2026-12-05T07:13:24.417563+00:00",
+  "count": 51,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "snippet": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+      "published_at": "2026-12-04T23:59:34+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "snippet": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+      "published_at": "2026-12-04T23:51:40+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "plunge"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
