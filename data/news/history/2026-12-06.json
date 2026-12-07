@@ -1,8 +1,32 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T21:48:17.070147+00:00",
-  "count": 11,
+  "generated_at": "2026-12-07T03:17:51.311040+00:00",
+  "count": 13,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+      "published_at": "2026-12-06T23:49:31+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+      "published_at": "2026-12-06T23:18:18+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "CoinDesk",
       "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
