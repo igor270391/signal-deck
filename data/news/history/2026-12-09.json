@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T02:28:14.324133+00:00",
+  "count": 2,
+  "items": [
+    {
+      "source": "CoinDesk",
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "snippet": "CFTC Chair Michael Selig touted his agency's recent work in remarks to the Blockchain Association's annual dinner and said it's working to issue a developer framework.",
+      "published_at": "2026-12-09T02:17:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Anthropic restricts frontier AI models from code-breaking research",
+      "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+      "published_at": "2026-12-09T01:27:31+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    }
+  ]
+}
