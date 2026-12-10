@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T06:46:32.036029+00:00",
-  "count": 56,
+  "generated_at": "2026-12-10T23:59:59.544777+00:00",
+  "count": 59,
   "items": [
     {
       "source": "CoinDesk",
@@ -50,6 +50,19 @@
       "triggers": []
     },
     {
+      "source": "Decrypt",
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "snippet": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming…",
+      "published_at": "2026-12-09T21:36:02+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "bullish"
+      ]
+    },
+    {
       "source": "Cointelegraph",
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
       "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -69,6 +82,35 @@
       "impact": "нейтральний",
       "coins": [],
       "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "snippet": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying…",
+      "published_at": "2026-12-09T20:46:04+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Позитивний тон для ETH за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "snippet": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+      "published_at": "2026-12-09T19:46:03+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "note": "Нейтрально щодо ETH, SOL -- прямого сигналу на ціну за ключовими словами не видно.",
       "triggers": []
     },
     {
