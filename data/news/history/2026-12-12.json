@@ -1,8 +1,137 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:37:36.419452+00:00",
-  "count": 1,
+  "generated_at": "2026-12-12T23:59:35.540110+00:00",
+  "count": 11,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "snippet": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
+      "published_at": "2026-12-12T18:55:27+00:00",
+      "impact": "негативний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Негативний тон для BTC за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "plunge"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "snippet": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+      "published_at": "2026-12-12T17:43:48+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "snippet": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+      "published_at": "2026-12-12T17:16:39+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "hack"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "snippet": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
+      "published_at": "2026-12-12T16:55:48+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "snippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "published_at": "2026-12-12T15:01:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "snippet": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole.",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "snippet": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday.",
+      "published_at": "2026-12-12T13:38:00+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "rebound",
+        "recovery"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published_at": "2026-12-12T13:19:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "published_at": "2026-12-12T12:02:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+      "published_at": "2026-12-12T09:13:00+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
     {
       "source": "Cointelegraph",
       "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
