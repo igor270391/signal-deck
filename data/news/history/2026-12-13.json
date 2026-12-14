@@ -1,8 +1,117 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T13:00:56.762817+00:00",
-  "count": 3,
+  "generated_at": "2026-12-14T04:22:46.339785+00:00",
+  "count": 11,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+      "published_at": "2026-12-13T23:16:27+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Нейтрально щодо BTC, ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "snippet": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
+      "published_at": "2026-12-13T19:30:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "snippet": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+      "published_at": "2026-12-13T17:56:09+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "ban"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "snippet": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and…",
+      "published_at": "2026-12-13T17:32:11+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "adoption",
+        "institutional"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "snippet": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to…",
+      "published_at": "2026-12-13T15:31:17+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "snippet": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+      "published_at": "2026-12-13T15:29:42+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Позитивний тон для ETH за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "published_at": "2026-12-13T15:01:03+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Нейтрально щодо BTC, ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published_at": "2026-12-13T14:25:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "Cointelegraph",
       "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
