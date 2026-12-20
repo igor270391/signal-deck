@@ -1,8 +1,21 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T16:05:55.280607+00:00",
-  "count": 6,
+  "generated_at": "2026-12-20T19:59:44.880357+00:00",
+  "count": 7,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "published_at": "2026-12-20T19:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "Decrypt",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
