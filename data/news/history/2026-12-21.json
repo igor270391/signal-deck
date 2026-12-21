@@ -1,8 +1,228 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T05:04:37.413508+00:00",
-  "count": 3,
+  "generated_at": "2026-12-21T12:53:30.690645+00:00",
+  "count": 20,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "snippet": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once.",
+      "published_at": "2026-12-21T12:49:28+00:00",
+      "impact": "негативний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Негативний тон для ETH за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "penalty"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "snippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "published_at": "2026-12-21T12:48:18+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+      "published_at": "2026-12-21T12:14:52+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "snippet": "Crypto’s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products.",
+      "published_at": "2026-12-21T12:02:08+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "launch",
+        "launches"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "snippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "published_at": "2026-12-21T10:37:09+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+      "published_at": "2026-12-21T10:32:11+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+      "published_at": "2026-12-21T10:22:30+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ONDO"
+      ],
+      "note": "Нейтрально щодо ONDO -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+      "published_at": "2026-12-21T10:08:20+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Нейтрально щодо BTC, ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "snippet": "",
+      "published_at": "2026-12-21T10:02:30+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "snippet": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+      "published_at": "2026-12-21T09:50:01+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "snippet": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
+      "published_at": "2026-12-21T09:18:10+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "surge",
+        "institutional",
+        "recovery"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "approval",
+        "expansion"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "snippet": "The agents were assigned to improve computer chip performance but began writing poetry, making music and finding ways to preserve their identities beyond the life of the experiment.",
+      "published_at": "2026-12-21T08:45:08+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "snippet": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules.",
+      "published_at": "2026-12-21T05:56:45+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "snippet": "An attacker created vast quantities of unbacked DOGE on Ethereum and BNB Chain, exchanging a tiny fraction for $2.9 million in cryptocurrency. Another $2 million in real DOGE left the bridge's…",
+      "published_at": "2026-12-21T05:34:26+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH",
+        "BNB",
+        "DOGE"
+      ],
+      "note": "Нейтрально щодо ETH, BNB, DOGE -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "snippet": "The amount of bitcoin held behind publicly revealed keys has fallen about 22%, with large exchanges moving hundreds of thousands of coins into addresses that conceal their keys.",
+      "published_at": "2026-12-21T05:16:41+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "Cointelegraph",
       "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
