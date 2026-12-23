@@ -1,18 +1,20 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-23T05:43:51.980150+00:00",
+  "generated_at": "2026-12-23T13:36:33.457915+00:00",
   "count": 40,
   "items": [
     {
       "source": "Cointelegraph",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "snippet": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+      "snippet": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
       "published_at": "2026-12-22T23:02:28+00:00",
-      "impact": "нейтральний",
+      "impact": "негативний",
       "coins": [],
-      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
-      "triggers": []
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "theft"
+      ]
     },
     {
       "source": "Cointelegraph",
