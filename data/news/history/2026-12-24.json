@@ -1,8 +1,72 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:40:04.370349+00:00",
-  "count": 14,
+  "generated_at": "2026-12-24T21:16:16.288793+00:00",
+  "count": 19,
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "The Best AI Large Language Models of 2026",
+      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "snippet": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry…",
+      "published_at": "2026-12-24T18:01:03+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "published_at": "2026-12-24T17:31:54+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "published_at": "2026-12-24T16:26:00+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "rally",
+        "recovery"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "snippet": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+      "published_at": "2026-12-24T16:01:02+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "Decrypt",
       "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -33,7 +97,7 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "snippet": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
       "published_at": "2026-12-24T13:17:43+00:00",
