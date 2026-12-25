@@ -1,8 +1,48 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T17:40:52.044360+00:00",
-  "count": 17,
+  "generated_at": "2026-12-25T22:44:22.490771+00:00",
+  "count": 20,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "published_at": "2026-12-25T21:50:46+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "snippet": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "published_at": "2026-12-25T18:01:02+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "published_at": "2026-12-25T18:00:00+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "adoption",
+        "institutional"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
