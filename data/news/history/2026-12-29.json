@@ -1,8 +1,23 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T22:45:35.008427+00:00",
-  "count": 37,
+  "generated_at": "2026-12-30T03:30:26.372139+00:00",
+  "count": 38,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "published_at": "2026-12-29T23:02:40+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH",
+        "SOL",
+        "DOGE"
+      ],
+      "note": "Нейтрально щодо ETH, SOL, DOGE -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
