@@ -1,8 +1,205 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T03:30:26.372139+00:00",
-  "count": 1,
+  "generated_at": "2026-12-30T11:46:44.600803+00:00",
+  "count": 16,
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "snippet": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+      "published_at": "2026-12-30T11:01:03+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "launch"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "adoption",
+        "institutional"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+      "published_at": "2026-12-30T10:25:56+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+      "snippet": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
+      "published_at": "2026-12-30T10:15:47+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+      "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "snippet": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5.",
+      "published_at": "2026-12-30T10:14:59+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+      "published_at": "2026-12-30T10:01:06+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "exploit",
+        "plunge"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+      "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+      "snippet": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.",
+      "published_at": "2026-12-30T09:18:02+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "XRP"
+      ],
+      "note": "Нейтрально щодо XRP -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+      "published_at": "2026-12-30T08:09:35+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+      "published_at": "2026-12-30T07:44:17+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "snippet": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among…",
+      "published_at": "2026-12-30T06:01:00+00:00",
+      "impact": "нейтральний",
+      "coins": [],
+      "note": "Нейтрально щодо загального ринку -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "snippet": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
+      "published_at": "2026-12-30T05:47:16+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC",
+        "XRP"
+      ],
+      "note": "Нейтрально щодо BTC, XRP -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "snippet": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its…",
+      "published_at": "2026-12-30T05:04:37+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH",
+        "SOL",
+        "DOGE"
+      ],
+      "note": "Нейтрально щодо ETH, SOL, DOGE -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "snippet": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7%…",
+      "published_at": "2026-12-30T04:50:01+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+      "published_at": "2026-12-30T03:58:16+00:00",
+      "impact": "негативний",
+      "coins": [
+        "SOL"
+      ],
+      "note": "Негативний тон для SOL за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "exploit",
+        "fraud"
+      ]
+    },
     {
       "source": "Cointelegraph",
       "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
