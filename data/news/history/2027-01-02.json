@@ -1,8 +1,93 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T09:01:46.927019+00:00",
-  "count": 3,
+  "generated_at": "2027-01-02T16:09:27.880100+00:00",
+  "count": 9,
   "items": [
+    {
+      "source": "CoinDesk",
+      "title": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+      "link": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+      "snippet": "The freeze left Iranians unable to transfer stablecoins into private wallets to hedge against the country's 74.5% annual inflation rate.",
+      "published_at": "2027-01-02T16:04:43+00:00",
+      "impact": "позитивний",
+      "coins": [],
+      "note": "Позитивний тон для загального ринку за ключовими словами.",
+      "triggers": [
+        "launch"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+      "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+      "snippet": "Exchanges are migrating wallets, Ethereum is planning a quantum-focused upgrade, and Bitcoin developers owe the community proposals by the end of January. Here's what's actually at risk, what's being…",
+      "published_at": "2027-01-02T16:01:04+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "note": "Позитивний тон для BTC, ETH за ключовими словами.",
+      "triggers": [
+        "upgrade"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+      "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+      "snippet": "In 2026, \"AI is slowing down\" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands.",
+      "published_at": "2027-01-02T14:01:03+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "ETH"
+      ],
+      "note": "Нейтрально щодо ETH -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "published_at": "2027-01-02T13:53:00+00:00",
+      "impact": "нейтральний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Нейтрально щодо BTC -- прямого сигналу на ціну за ключовими словами не видно.",
+      "triggers": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "link": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "snippet": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday.",
+      "published_at": "2027-01-02T13:47:43+00:00",
+      "impact": "позитивний",
+      "coins": [
+        "BTC"
+      ],
+      "note": "Позитивний тон для BTC за ключовими словами.",
+      "triggers": [
+        "surge",
+        "surges"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "snippet": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
+      "published_at": "2027-01-02T13:38:00+00:00",
+      "impact": "негативний",
+      "coins": [],
+      "note": "Негативний тон для загального ринку за ключовими словами -- варто звернути увагу.",
+      "triggers": [
+        "breach",
+        "fine"
+      ]
+    },
     {
       "source": "Cointelegraph",
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
